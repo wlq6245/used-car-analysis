@@ -1,0 +1,11 @@
+# 数据文件（体积较大，不纳入版本控制）
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 系统
+.DS_Store
+Thumbs.db
